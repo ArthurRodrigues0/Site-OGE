@@ -1,0 +1,31 @@
+{
+  "sistema": {
+    "nome": "Sistema de Tickets de Suporte",
+    "versao": "1.0.0",
+    "empresa": "Sua Empresa",
+    "logo": "",
+    "tema": "claro"
+  },
+  "notificacoes": {
+    "email": true,
+    "browser": true,
+    "som": false
+  },
+  "tickets": {
+    "numeracaoAutomatica": true,
+    "prefixo": "TK",
+    "statusPadrao": "ABERTO",
+    "prioridadePadrao": "MEDIA",
+    "tempoLimiteResposta": 24
+  },
+  "usuarios": {
+    "registroLivre": false,
+    "perfilPadrao": "USUARIO",
+    "senhaObrigatoria": true
+  },
+  "interface": {
+    "ticketsPorPagina": 10,
+    "formatoData": "dd/MM/yyyy HH:mm",
+    "idioma": "pt-BR"
+  }
+}

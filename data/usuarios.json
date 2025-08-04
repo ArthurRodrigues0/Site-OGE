@@ -1,0 +1,42 @@
+[
+  {
+    "id": "USR001",
+    "nome": "Administrador",
+    "email": "admin@sistema.com",
+    "perfil": "ADMIN",
+    "departamento": "TI",
+    "ativo": true,
+    "dataCriacao": "2025-01-01T08:00:00",
+    "senha": "admin123"
+  },
+  {
+    "id": "USR002",
+    "nome": "Técnico Suporte",
+    "email": "tecnico@sistema.com",
+    "perfil": "TECNICO",
+    "departamento": "Suporte",
+    "ativo": true,
+    "dataCriacao": "2025-01-01T08:00:00",
+    "senha": "tecnico123"
+  },
+  {
+    "id": "USR003",
+    "nome": "João Silva",
+    "email": "joao.silva@empresa.com",
+    "perfil": "USUARIO",
+    "departamento": "Vendas",
+    "ativo": true,
+    "dataCriacao": "2025-01-01T08:00:00",
+    "senha": "usuario123"
+  },
+  {
+    "id": "USR004",
+    "nome": "Maria Santos",
+    "email": "maria.santos@empresa.com",
+    "perfil": "USUARIO",
+    "departamento": "Marketing",
+    "ativo": true,
+    "dataCriacao": "2025-01-01T08:00:00",
+    "senha": "usuario123"
+  }
+]
