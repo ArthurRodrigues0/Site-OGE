@@ -1,0 +1,51 @@
+[
+  {
+    "id": "CAT001",
+    "nome": "Hardware",
+    "descricao": "Problemas relacionados a equipamentos físicos",
+    "cor": "#ff6b6b",
+    "ativa": true
+  },
+  {
+    "id": "CAT002",
+    "nome": "Software",
+    "descricao": "Problemas relacionados a programas e aplicações",
+    "cor": "#4ecdc4",
+    "ativa": true
+  },
+  {
+    "id": "CAT003",
+    "nome": "Rede",
+    "descricao": "Problemas de conectividade e internet",
+    "cor": "#45b7d1",
+    "ativa": true
+  },
+  {
+    "id": "CAT004",
+    "nome": "Acesso",
+    "descricao": "Problemas de login, senhas e permissões",
+    "cor": "#feca57",
+    "ativa": true
+  },
+  {
+    "id": "CAT005",
+    "nome": "Email",
+    "descricao": "Problemas relacionados ao correio eletrônico",
+    "cor": "#ff9ff3",
+    "ativa": true
+  },
+  {
+    "id": "CAT006",
+    "nome": "Impressão",
+    "descricao": "Problemas com impressoras e documentos",
+    "cor": "#54a0ff",
+    "ativa": true
+  },
+  {
+    "id": "CAT007",
+    "nome": "Outros",
+    "descricao": "Outros tipos de problemas não categorizados",
+    "cor": "#96ceb4",
+    "ativa": true
+  }
+]
